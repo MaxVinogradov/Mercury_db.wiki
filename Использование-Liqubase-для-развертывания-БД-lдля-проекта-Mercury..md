@@ -6,8 +6,10 @@
 2. Включенный интернет для выкачивания зависимостей
 3. Установленная на компьютере Oracle XE  с уже созданным пользователем и паролем который указан в pom.xml в разделе properties. На данный момент пользователь - social_publisher1, пароль - 0000 (в дальнейшем они могут меняться).
 4. Указать флаги локали Maven и Oracle XE, а именно `-Duser.region=us -Duser.language=en`
+5. Для развертывания выполнить в Maven выполнить clean -> install.
 
 Подробнее процесс установки локалей в IDE Intelij Idea описывается по 
 [ссылке](http://javabicycle.blogspot.com/2014_07_01_archive.html) 
 в разделе Oracle connection.
+
 
